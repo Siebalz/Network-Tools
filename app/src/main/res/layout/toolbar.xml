@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Toolbar dipakai bersama oleh semua layar lewat <include layout="@layout/toolbar" />,
+    jadi tampilannya cukup diatur di satu tempat ini.
+    Overlay Dark.ActionBar membuat ikon dan teks toolbar jadi putih di atas latar biru.
+    Judulnya tidak ditulis di sini: otomatis mengambil android:label Activity di manifest.
+-->
+<com.google.android.material.appbar.MaterialToolbar xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/toolbar_height"
+    android:background="@color/primary"
+    android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+    app:navigationIconTint="@color/white"
+    app:titleTextColor="@color/white" />

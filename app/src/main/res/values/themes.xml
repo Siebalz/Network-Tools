@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        Tema utama. "NoActionBar" karena toolbar dibuat sendiri di layout/toolbar.xml.
+        Kalau ActionBar bawaan masih aktif, setSupportActionBar() akan crash.
+        Warna diambil dari colors.xml, jadi mengganti warna aplikasi cukup di sana.
+    -->
+    <style name="Theme.NetworkTools" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/background</item>
+    </style>
+
+    <!--
+        Style = kumpulan atribut yang disimpan dengan nama, lalu dipakai di banyak view
+        lewat style="@style/Nama". Supaya tidak menulis ulang atribut yang sama
+        di setiap kartu atau teks.
+    -->
+    <style name="CardTool" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="CardPlain" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">1dp</item>
+    </style>
+
+    <style name="CardIcon">
+        <item name="android:padding">12dp</item>
+        <item name="android:background">@drawable/bg_icon_circle</item>
+        <item name="android:tint">@color/primary</item>
+    </style>
+
+    <style name="CardTitle">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="CardSubtitle">
+        <item name="android:textSize">@dimen/text_small</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="SectionLabel">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="InfoLabel">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="InfoValue">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Terminal">
+        <item name="android:background">@drawable/bg_terminal</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/terminal_text</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:minHeight">160dp</item>
+    </style>
+</resources>

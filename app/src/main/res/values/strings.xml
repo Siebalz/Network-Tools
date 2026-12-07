@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Network Tools</string>
+
+    <!--
+        Semua teks yang tampil ditaruh di sini, bukan ditulis langsung di layout atau Java.
+        Manfaatnya: mudah diubah di satu tempat dan siap diterjemahkan (P2: resources).
+    -->
+    <!-- Judul layar -->
+    <string name="title_status">Status Jaringan</string>
+    <string name="title_ping">Ping &amp; Cek Port</string>
+    <string name="title_subnet">Kalkulator Subnet</string>
+    <string name="title_history">Riwayat</string>
+    <string name="title_about">Tentang Aplikasi</string>
+    <string name="title_host_picker">Pilih Host</string>
+
+    <!-- Layar utama -->
+    <string name="main_header_title">Network Tools</string>
+    <string name="main_header_subtitle">Alat bantu jaringan sederhana untuk tugas Pemrograman Android</string>
+    <string name="section_tools">ALAT JARINGAN</string>
+    <string name="card_status">Status Jaringan</string>
+    <string name="card_status_desc">Jenis koneksi, IP, gateway, dan DNS</string>
+    <string name="card_ping">Ping &amp; Port</string>
+    <string name="card_ping_desc">Uji jangkauan host dan port TCP</string>
+    <string name="card_subnet">Subnet</string>
+    <string name="card_subnet_desc">Hitung network, broadcast, dan range host</string>
+    <string name="card_history">Riwayat</string>
+    <string name="card_history_desc">Hasil pengujian sebelumnya</string>
+    <string name="fab_quick">Cek cepat jaringan</string>
+
+    <!-- Menu -->
+    <string name="menu_history">Riwayat</string>
+    <string name="menu_about">Tentang</string>
+    <string name="menu_exit">Keluar</string>
+    <string name="menu_clear_all">Hapus semua</string>
+    <string name="menu_copy">Salin hasil</string>
+    <string name="menu_share">Bagikan</string>
+    <string name="menu_clear">Bersihkan</string>
+    <string name="more_options">Opsi lainnya</string>
+
+    <!-- Dialog -->
+    <string name="dialog_quick_title">Status Cepat</string>
+    <string name="dialog_detail">Detail</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_close">Tutup</string>
+    <string name="dialog_yes">Ya</string>
+    <string name="dialog_cancel">Batal</string>
+    <string name="dialog_exit_title">Keluar aplikasi?</string>
+    <string name="dialog_exit_message">Anda yakin ingin menutup Network Tools?</string>
+    <string name="dialog_clear_title">Hapus semua riwayat?</string>
+    <string name="dialog_clear_message">Seluruh riwayat pengujian akan dihapus dan tidak dapat dikembalikan.</string>
+
+    <!-- Status jaringan -->
+    <string name="label_type">Koneksi</string>
+    <string name="label_internet">Internet</string>
+    <string name="label_ip">Alamat IP</string>
+    <string name="label_gateway">Gateway</string>
+    <string name="label_dns">DNS</string>
+    <string name="label_iface">Interface</string>
+    <string name="btn_refresh">Segarkan</string>
+    <string name="btn_calc_subnet">Hitung subnet jaringan ini</string>
+    <string name="status_disconnected">Tidak ada koneksi</string>
+    <string name="status_disconnected_desc">Hubungkan perangkat ke WiFi atau data seluler.</string>
+    <string name="status_online">Terhubung ke internet</string>
+    <string name="status_offline">Terhubung, tetapi tanpa akses internet</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+
+    <!-- Ping & port -->
+    <string name="hint_host">Host atau IP (contoh: google.com)</string>
+    <string name="hint_port">Port</string>
+    <string name="btn_pick_host">Pilih host</string>
+    <string name="rb_ping">Ping</string>
+    <string name="rb_port">Cek port TCP</string>
+    <string name="label_count">Jumlah percobaan</string>
+    <string name="cb_save">Simpan ke riwayat</string>
+    <string name="sw_timeout">Timeout panjang (10 detik)</string>
+    <string name="btn_run">Jalankan</string>
+    <string name="label_result">Hasil</string>
+    <string name="hint_result">Hasil akan tampil di sini.</string>
+    <string name="err_host_empty">Host tidak boleh kosong</string>
+    <string name="err_port_invalid">Port harus 1 sampai 65535</string>
+    <string name="toast_copied">Hasil disalin</string>
+    <string name="toast_nothing">Belum ada hasil</string>
+    <string name="share_chooser">Bagikan hasil lewat</string>
+
+    <!-- Subnet -->
+    <string name="hint_ip">Alamat IPv4 (contoh: 192.168.1.10)</string>
+    <string name="label_prefix">Prefix (CIDR)</string>
+    <string name="btn_calc">Hitung</string>
+    <string name="btn_share">Bagikan hasil</string>
+    <string name="err_ip_invalid">Alamat IPv4 tidak valid</string>
+
+    <!-- Riwayat -->
+    <string name="history_empty">Belum ada riwayat.\nJalankan ping atau hitung subnet terlebih dahulu.</string>
+
+    <!-- Host picker -->
+    <string name="picker_hint">Pilih salah satu host untuk diuji</string>
+
+    <!-- Tentang -->
+    <string name="about_version">Versi 1.0</string>
+    <string name="about_desc">Network Tools adalah aplikasi sederhana untuk membantu pekerjaan jaringan: melihat status koneksi, menguji ping dan port TCP, serta menghitung subnet IPv4.</string>
+    <string name="about_task_title">Tugas Pemrograman Android</string>
+    <string name="about_task_body">Nama: (isi nama Anda)\nNIM: (isi NIM Anda)\nProgram Studi: PJJ Informatika S1\nUniversitas Siber Asia</string>
+    <string name="btn_open_docs">Buka dokumentasi Android</string>
+    <string name="btn_send_email">Kirim email</string>
+    <string name="btn_share_app">Bagikan aplikasi</string>
+    <string name="toast_logo">Network Tools v1.0</string>
+    <string name="err_no_app">Tidak ada aplikasi yang dapat menangani aksi ini</string>
+    <string name="email_subject">Masukan untuk Network Tools</string>
+    <string name="share_app_text">Coba aplikasi Network Tools: ping, cek port, dan kalkulator subnet.</string>
+
+    <!--
+        Array. Dipakai lewat android:entries (Spinner) atau getStringArray() (RecyclerView).
+        Prefix dibatasi /8 sampai /30 karena itu yang umum dipakai untuk subnetting.
+        Daftar host boleh diganti sesuai kebutuhan.
+    -->
+    <string-array name="ping_counts">
+        <item>1</item>
+        <item>3</item>
+        <item>5</item>
+    </string-array>
+
+    <string-array name="prefix_list">
+        <item>/8</item><item>/9</item><item>/10</item><item>/11</item>
+        <item>/12</item><item>/13</item><item>/14</item><item>/15</item>
+        <item>/16</item><item>/17</item><item>/18</item><item>/19</item>
+        <item>/20</item><item>/21</item><item>/22</item><item>/23</item>
+        <item>/24</item><item>/25</item><item>/26</item><item>/27</item>
+        <item>/28</item><item>/29</item><item>/30</item>
+    </string-array>
+
+    <string-array name="common_hosts">
+        <item>google.com</item>
+        <item>8.8.8.8</item>
+        <item>1.1.1.1</item>
+        <item>cloudflare.com</item>
+        <item>github.com</item>
+        <item>detik.com</item>
+        <item>kompas.com</item>
+        <item>192.168.1.1</item>
+    </string-array>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- INTERNET: dibutuhkan untuk ping dan koneksi socket -->
+    <!-- ACCESS_NETWORK_STATE: dibutuhkan untuk membaca status koneksi (NetworkHelper) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NetworkTools">
+
+        <!-- Activity utama: punya intent-filter MAIN + LAUNCHER -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+            Setiap Activity wajib didaftarkan di sini, kalau tidak aplikasi crash
+            saat membukanya.
+            parentActivityName memberi tahu Android layar induknya, sehingga
+            tombol Up (panah kembali di toolbar) tahu harus kembali ke mana.
+        -->
+        <activity
+            android:name=".StatusActivity"
+            android:label="@string/title_status"
+            android:parentActivityName=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PingActivity"
+            android:label="@string/title_ping"
+            android:parentActivityName=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HostPickerActivity"
+            android:label="@string/title_host_picker"
+            android:parentActivityName=".PingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".SubnetActivity"
+            android:label="@string/title_subnet"
+            android:parentActivityName=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HistoryActivity"
+            android:label="@string/title_history"
+            android:parentActivityName=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AboutActivity"
+            android:label="@string/title_about"
+            android:parentActivityName=".MainActivity"
+            android:exported="false" />
+    </application>
+</manifest>
